@@ -1,4 +1,4 @@
-# Análise de Sentimentos em Avaliações de Produtos — B2W
+# Análise de Sentimentos em Avaliações de Produtos - B2W
 
 ## Visão geral
 
